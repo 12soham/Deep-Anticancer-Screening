@@ -1,9 +1,9 @@
 # 🎓 QUICK START GUIDE
 
-## Graph Neural Network-Based Drug Candidate Shortlisting for Cancer Treatment
+## AI: Graph Neural Network-Based Prediction of Anticancer Drug Molecules Using Molecular Graph Representations
 
 ### 📌 Project Overview
-**OncoScreen AI** is a professional-grade Graph Neural Network (GNN) system for predicting anticancer drug potency. It translates raw molecular structures (SMILES) into graphs and identifies potential tumor growth inhibitors.
+**AI: Graph Neural Network-Based Prediction of Anticancer Drug Molecules Using Molecular Graph Representations** is a professional-grade Graph Neural Network (GNN) system for predicting anticancer drug potency. It translates raw molecular structures (SMILES) into graphs and identifies potential tumor growth inhibitors.
 
 The project includes:
 - ✅ **Advanced GNN Engine**: Trained on real-world ChEMBL & NCI-60 datasets.
@@ -62,7 +62,7 @@ python notebooks/04_gnn_training.py
 
 **Training Time**: ~10-15 min (GPU) / ~45-60 min (CPU)
 
-### Step 5: Launch OncoScreen AI Interface
+### Step 5: Launch AI: Graph Neural Network-Based Prediction of Anticancer Drug Molecules Using Molecular Graph Representations Interface
 
 1. **Start Backend (FastAPI)**:
 ```bash

@@ -1,0 +1,26 @@
+<svg width="300" height="180" viewBox="0 0 130 80" xmlns="http://www.w3.org/2000/svg">
+  <!-- Batch Screening Results Mockup -->
+  <rect width="130" height="80" fill="#f0f0f0" stroke="#667eea" stroke-width="2"/>
+  
+  <!-- Header -->
+  <rect x="8" y="8" width="114" height="8" fill="#667eea"/>
+  <text x="65" y="14" font-size="6" fill="white" text-anchor="middle" font-weight="bold">Screening Results</text>
+  
+  <!-- Result cards -->
+  <rect x="8" y="20" width="25" height="12" fill="#764ba2" opacity="0.6"/>
+  <rect x="36" y="20" width="25" height="12" fill="#764ba2" opacity="0.6"/>
+  <rect x="64" y="20" width="25" height="12" fill="#764ba2" opacity="0.6"/>
+  
+  <!-- Score indicators -->
+  <text x="20" y="28" font-size="6" fill="white" text-anchor="middle" font-weight="bold">85%</text>
+  <text x="48" y="28" font-size="6" fill="white" text-anchor="middle" font-weight="bold">92%</text>
+  <text x="76" y="28" font-size="6" fill="white" text-anchor="middle" font-weight="bold">78%</text>
+  
+  <!-- Data rows -->
+  <rect x="8" y="36" width="114" height="4" fill="#667eea" opacity="0.3"/>
+  <rect x="8" y="44" width="114" height="4" fill="#667eea" opacity="0.3"/>
+  <rect x="8" y="52" width="114" height="4" fill="#667eea" opacity="0.3"/>
+  
+  <!-- Statistics -->
+  <text x="65" y="70" font-size="8" fill="#667eea" text-anchor="middle" font-weight="bold">1000+ Compounds Screened</text>
+</svg>

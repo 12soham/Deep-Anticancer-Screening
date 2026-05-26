@@ -7,7 +7,7 @@
 ---
 
 ## ⚖️ Abstract
-This paper presents **OncoScreen AI**, a novel computational framework for accelerating drug discovery in oncology using Graph Neural Networks (GNN). Traditional methods relying on molecular fingerprints often lose critical structural information. Our approach represents chemical compounds as directed graphs, utilizing biological activity data from the ChEMBL and NCI-60 databases. By processing 36 atom-level and 13 bond-level features through multi-layer Graph Convolutional Networks (GCN), the proposed model achieves an accuracy of approximately 85% and an AUC-ROC of 0.91 in predicting Growth Inhibition (GI50). This work demonstrates the superiority of graph-based representations over traditional Morgan fingerprints for identifying potent anticancer candidates.
+This paper presents **AI: Graph Neural Network-Based Prediction of Anticancer Drug Molecules Using Molecular Graph Representations**, a novel computational framework for accelerating drug discovery in oncology using Graph Neural Networks (GNN). Traditional methods relying on molecular fingerprints often lose critical structural information. Our approach represents chemical compounds as directed graphs, utilizing biological activity data from the ChEMBL and NCI-60 databases. By processing 36 atom-level and 13 bond-level features through multi-layer Graph Convolutional Networks (GCN), the proposed model achieves an accuracy of approximately 85% and an AUC-ROC of 0.91 in predicting Growth Inhibition (GI50). This work demonstrates the superiority of graph-based representations over traditional Morgan fingerprints for identifying potent anticancer candidates.
 
 ---
 
@@ -59,15 +59,15 @@ The results indicate that GNNs are significantly better at capturing the "pharma
 
 ---
 
-## VI. Software Implementation: OncoScreen AI
+## VI. Software Implementation: AI: Graph Neural Network-Based Prediction of Anticancer Drug Molecules Using Molecular Graph Representations
 The methodology was deployed as a full-stack application:
-- **OncoScreen Dashboard**: An interactive React-based interface for single-molecule structural analysis and Lipinski rule verification.
+- **GNN Drug Prediction Dashboard**: An interactive React-based interface for single-molecule structural analysis and Lipinski rule verification.
 - **High-Throughput Screening**: A batch processing module capable of filtering thousands of candidates per second using the optimized GNN engine.
 
 ---
 
 ## VII. Conclusion
-OncoScreen AI demonstrates that Graph Neural Networks provide a robust and scientifically accurate platform for anticancer drug discovery. By integrating real-world datasets and advanced structural modeling, we provide a tool that can significantly reduce the time required for early-stage therapeutic shortlisting.
+GNN Drug Prediction demonstrates that Graph Neural Networks provide a robust and scientifically accurate platform for anticancer drug discovery. By integrating real-world datasets and advanced structural modeling, we provide a tool that can significantly reduce the time required for early-stage therapeutic shortlisting.
 
 ---
 

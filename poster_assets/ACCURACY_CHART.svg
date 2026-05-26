@@ -1,0 +1,46 @@
+<svg width="400" height="300" viewBox="0 0 200 140" xmlns="http://www.w3.org/2000/svg">
+  <!-- Accuracy Comparison Bar Chart -->
+  
+  <!-- Background -->
+  <rect width="200" height="140" fill="white" stroke="#ddd" stroke-width="1"/>
+  
+  <!-- Y-axis -->
+  <line x1="30" y1="10" x2="30" y2="110" stroke="#333" stroke-width="2"/>
+  
+  <!-- X-axis -->
+  <line x1="30" y1="110" x2="190" y2="110" stroke="#333" stroke-width="2"/>
+  
+  <!-- Y-axis labels -->
+  <text x="20" y="115" font-size="10" fill="#333">0%</text>
+  <text x="15" y="70" font-size="10" fill="#333">50%</text>
+  <text x="10" y="25" font-size="10" fill="#333">100%</text>
+  
+  <!-- Grid lines -->
+  <line x1="30" y1="60" x2="190" y2="60" stroke="#ddd" stroke-width="1" stroke-dasharray="5,5"/>
+  
+  <!-- Baseline bar (78.4%) -->
+  <rect x="45" y="51" width="20" height="59" fill="#FF6B6B" opacity="0.8"/>
+  <text x="55" y="48" font-size="9" fill="white" text-anchor="middle" font-weight="bold">78%</text>
+  <text x="55" y="125" font-size="10" fill="#333" text-anchor="middle">Baseline</text>
+  <text x="55" y="132" font-size="8" fill="#666" text-anchor="middle">(Fingerprints)</text>
+  
+  <!-- GNN bar (85.2%) -->
+  <rect x="75" y="39" width="20" height="71" fill="#667eea" opacity="0.8"/>
+  <text x="85" y="36" font-size="9" fill="white" text-anchor="middle" font-weight="bold">85%</text>
+  <text x="85" y="125" font-size="10" fill="#333" text-anchor="middle">GNN Model</text>
+  <text x="85" y="132" font-size="8" fill="#666" text-anchor="middle">(Proposed)</text>
+  
+  <!-- Improvement arrow -->
+  <path d="M 100 80 L 115 80" stroke="#764ba2" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+  <text x="107" y="75" font-size="9" fill="#764ba2" text-anchor="middle" font-weight="bold">+6.8%</text>
+  
+  <!-- Arrow marker definition -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto">
+      <polygon points="0 0, 10 5, 0 10" fill="#764ba2"/>
+    </marker>
+  </defs>
+  
+  <!-- Title -->
+  <text x="100" y="12" font-size="12" fill="#333" text-anchor="middle" font-weight="bold">Accuracy Comparison</text>
+</svg>

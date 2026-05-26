@@ -22,42 +22,6 @@ def explore_dataset(data_path: str):
     """
     Explore and visualize the cancer drug screening dataset.
     
-    Args:
-        data_path: Path to the raw CSV dataset
-    """
-    print("=" * 70)
-    print("CANCER DRUG SCREENING DATASET EXPLORATION")
-    print("=" * 70 + "\n")
-    
-    # Load and preprocess data
-    df, stats = load_and_preprocess_data(data_path, threshold=6.0)
-    
-    # Display first few rows
-    print("\n📋 Sample Data (first 5 rows):")
-    print(df.head())
-    
-    # Visualizations
-    create_visualizations(df)
-    
-    print("\n✅ Dataset exploration complete!")
-    print("Processed data is ready for molecular representation (Step 2)")
-
-
-def create_visualizations(df: pd.DataFrame):
-    """
-    Create visualization plots for the dataset.
-    
-    Args:
-        df: Processed DataFrame
-    """
-    fig, axes = plt.subplots(2, 2, figsize=(14, 10))
-    fig.suptitle('Cancer Drug Screening Dataset Analysis', fontsize=16, fontweight='bold')
-    
-    # 1. Class Distribution
-    ax1 = axes[0, 0]
-    class_counts = df['label'].value_counts()
-    colors = ['#e74c3c', '#2ecc71']  # Red for inactive, green for active
-    ax1.bar(['Inactive (0)', 'Active (1)'], class_counts.values, color=colors, alpha=0.7, edgecolor='black')
     ax1.set_ylabel('Number of Compounds', fontweight='bold')
     ax1.set_title('Class Distribution', fontweight='bold')
     ax1.grid(axis='y', alpha=0.3)
@@ -124,3 +88,40 @@ if __name__ == "__main__":
         print("  python create_sample_data.py")
     else:
         explore_dataset(data_path)
+
+    Args:
+        data_path: Path to the raw CSV dataset
+    """
+    print("=" * 70)
+    print("CANCER DRUG SCREENING DATASET EXPLORATION")
+    print("=" * 70 + "\n")
+    
+    # Load and preprocess data
+    df, stats = load_and_preprocess_data(data_path, threshold=6.0)
+    
+    # Display first few rows
+    print("\n📋 Sample Data (first 5 rows):")
+    print(df.head())
+    
+    # Visualizations
+    create_visualizations(df)
+    
+    print("\n✅ Dataset exploration complete!")
+    print("Processed data is ready for molecular representation (Step 2)")
+
+
+def create_visualizations(df: pd.DataFrame):
+    """
+    Create visualization plots for the dataset.
+    
+    Args:
+        df: Processed DataFrame
+    """
+    fig, axes = plt.subplots(2, 2, figsize=(14, 10))
+    fig.suptitle('Cancer Drug Screening Dataset Analysis', fontsize=16, fontweight='bold')
+    
+    # 1. Class Distribution
+    ax1 = axes[0, 0]
+    class_counts = df['label'].value_counts()
+    colors = ['#e74c3c', '#2ecc71']  # Red for inactive, green for active
+    ax1.bar(['Inactive (0)', 'Active (1)'], class_counts.values, color=colors, alpha=0.7, edgecolor='black')

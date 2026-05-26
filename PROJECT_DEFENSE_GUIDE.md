@@ -1,11 +1,11 @@
-# 🎓 OncoScreen AI: Project Defense & Technical Guide
+# 🎓 AI: Graph Neural Network-Based Prediction of Anticancer Drug Molecules Using Molecular Graph Representations: Project Defense & Technical Guide
 
-This document is specifically prepared for your **Project Defense / Viva** with your mentor or teacher. It explains the "Why" and "How" of every component in the OncoScreen project.
+This document is specifically prepared for your **Project Defense / Viva** with your mentor or teacher. It explains the "Why" and "How" of every component in the GNN Drug Prediction project.
 
 ---
 
 ## 1. Project Identity
-*   **Name**: OncoScreen AI (formerly DrugDiscover)
+*   **Name**: AI: Graph Neural Network-Based Prediction of Anticancer Drug Molecules Using Molecular Graph Representations (formerly DrugDiscover)
 *   **Domain**: Computational Oncology & AI-Driven Drug Discovery.
 *   **Objective**: To shortlist potential anticancer drug candidates using Graph Neural Networks (GNN) to predict their effectiveness against tumor growth.
 *   **Meaning of Name**: **Onco-** (Cancer) + **Screen** (Virtual Screening).

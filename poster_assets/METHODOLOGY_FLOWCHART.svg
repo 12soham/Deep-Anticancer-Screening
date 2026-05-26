@@ -1,0 +1,60 @@
+<svg width="600" height="200" viewBox="0 0 300 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Methodology Flowchart -->
+  
+  <!-- Background -->
+  <rect width="300" height="100" fill="white" stroke="#ddd" stroke-width="1"/>
+  
+  <!-- Title -->
+  <text x="150" y="15" font-size="12" fill="#333" text-anchor="middle" font-weight="bold">GNN Methodology Pipeline</text>
+  
+  <!-- Flowchart boxes -->
+  
+  <!-- Step 1: SMILES Input -->
+  <rect x="10" y="30" width="35" height="25" fill="#667eea" stroke="#333" stroke-width="1" rx="3"/>
+  <text x="27.5" y="50" font-size="7" fill="white" text-anchor="middle" font-weight="bold">SMILES</text>
+  
+  <!-- Arrow 1 -->
+  <path d="M 45 42.5 L 55 42.5" stroke="#333" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+  
+  <!-- Step 2: Graph Conversion -->
+  <rect x="55" y="30" width="40" height="25" fill="#667eea" stroke="#333" stroke-width="1" rx="3"/>
+  <text x="75" y="48" font-size="7" fill="white" text-anchor="middle" font-weight="bold">Convert</text>
+  <text x="75" y="56" font-size="6" fill="white" text-anchor="middle">to Graph</text>
+  
+  <!-- Arrow 2 -->
+  <path d="M 95 42.5 L 105 42.5" stroke="#333" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+  
+  <!-- Step 3: Feature Extraction -->
+  <rect x="105" y="30" width="45" height="25" fill="#764ba2" stroke="#333" stroke-width="1" rx="3"/>
+  <text x="127.5" y="48" font-size="7" fill="white" text-anchor="middle" font-weight="bold">Features</text>
+  <text x="127.5" y="56" font-size="6" fill="white" text-anchor="middle">36 + 13</text>
+  
+  <!-- Arrow 3 -->
+  <path d="M 150 42.5 L 160 42.5" stroke="#333" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+  
+  <!-- Step 4: GCN Layers -->
+  <rect x="160" y="30" width="40" height="25" fill="#764ba2" stroke="#333" stroke-width="1" rx="3"/>
+  <text x="180" y="48" font-size="7" fill="white" text-anchor="middle" font-weight="bold">GCN</text>
+  <text x="180" y="56" font-size="6" fill="white" text-anchor="middle">Layers</text>
+  
+  <!-- Arrow 4 -->
+  <path d="M 200 42.5 L 210 42.5" stroke="#333" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+  
+  <!-- Step 5: Prediction -->
+  <rect x="210" y="30" width="40" height="25" fill="#f093fb" stroke="#333" stroke-width="1" rx="3"/>
+  <text x="230" y="50" font-size="7" fill="#333" text-anchor="middle" font-weight="bold">Score</text>
+  
+  <!-- Key Features Below -->
+  <text x="15" y="75" font-size="7" fill="#333" font-weight="bold">Key Features:</text>
+  <text x="15" y="83" font-size="6" fill="#666">• 36 Atom-level features</text>
+  <text x="15" y="90" font-size="6" fill="#666">• 13 Bond-level features</text>
+  <text x="100" y="83" font-size="6" fill="#666">• Message Passing</text>
+  <text x="100" y="90" font-size="6" fill="#666">• Global Mean Pooling</text>
+  
+  <!-- Arrow marker -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto">
+      <polygon points="0 0, 10 5, 0 10" fill="#333"/>
+    </marker>
+  </defs>
+</svg>

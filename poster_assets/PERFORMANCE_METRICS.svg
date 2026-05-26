@@ -1,0 +1,64 @@
+<svg width="500" height="350" viewBox="0 0 250 175" xmlns="http://www.w3.org/2000/svg">
+  <!-- Performance Metrics - Multiple Metrics Chart -->
+  
+  <!-- Background -->
+  <rect width="250" height="175" fill="white" stroke="#ddd" stroke-width="1"/>
+  
+  <!-- Title -->
+  <text x="125" y="15" font-size="13" fill="#333" text-anchor="middle" font-weight="bold">Performance Metrics Comparison</text>
+  
+  <!-- Y-axis -->
+  <line x1="35" y1="20" x2="35" y2="140" stroke="#333" stroke-width="2"/>
+  
+  <!-- X-axis -->
+  <line x1="35" y1="140" x2="240" y2="140" stroke="#333" stroke-width="2"/>
+  
+  <!-- Y-axis labels -->
+  <text x="25" y="145" font-size="9" fill="#333">0.0</text>
+  <text x="25" y="95" font-size="9" fill="#333">0.5</text>
+  <text x="25" y="25" font-size="9" fill="#333">1.0</text>
+  
+  <!-- Grid lines -->
+  <line x1="35" y1="90" x2="240" y2="90" stroke="#ddd" stroke-width="1" stroke-dasharray="3,3"/>
+  
+  <!-- Metric 1: Accuracy (78.4% baseline, 85.2% GNN) -->
+  <!-- Baseline -->
+  <rect x="50" y="91" width="12" height="49" fill="#FF6B6B" opacity="0.8"/>
+  <text x="56" y="150" font-size="8" fill="#333" text-anchor="middle">Accuracy</text>
+  
+  <!-- GNN -->
+  <rect x="65" y="80" width="12" height="60" fill="#667eea" opacity="0.8"/>
+  
+  <!-- Metric 2: AUC-ROC (0.82 baseline, 0.91 GNN) -->
+  <!-- Baseline -->
+  <rect x="100" y="83" width="12" height="57" fill="#FF6B6B" opacity="0.8"/>
+  <text x="106" y="150" font-size="8" fill="#333" text-anchor="middle">AUC-ROC</text>
+  
+  <!-- GNN -->
+  <rect x="115" y="75" width="12" height="65" fill="#667eea" opacity="0.8"/>
+  
+  <!-- Metric 3: Precision (0.74 baseline, 0.83 GNN) -->
+  <!-- Baseline -->
+  <rect x="150" y="88" width="12" height="52" fill="#FF6B6B" opacity="0.8"/>
+  <text x="156" y="150" font-size="8" fill="#333" text-anchor="middle">Precision</text>
+  
+  <!-- GNN -->
+  <rect x="165" y="78" width="12" height="62" fill="#667eea" opacity="0.8"/>
+  
+  <!-- Legend -->
+  <rect x="190" y="25" width="12" height="12" fill="#FF6B6B" opacity="0.8"/>
+  <text x="208" y="34" font-size="9" fill="#333">Baseline</text>
+  
+  <rect x="190" y="45" width="12" height="12" fill="#667eea" opacity="0.8"/>
+  <text x="208" y="54" font-size="9" fill="#333">GNN</text>
+  
+  <!-- Value labels -->
+  <text x="56" y="88" font-size="7" fill="white" text-anchor="middle" font-weight="bold">78%</text>
+  <text x="71" y="77" font-size="7" fill="white" text-anchor="middle" font-weight="bold">85%</text>
+  
+  <text x="106" y="80" font-size="7" fill="white" text-anchor="middle" font-weight="bold">.82</text>
+  <text x="121" y="72" font-size="7" fill="white" text-anchor="middle" font-weight="bold">.91</text>
+  
+  <text x="156" y="85" font-size="7" fill="white" text-anchor="middle" font-weight="bold">.74</text>
+  <text x="171" y="75" font-size="7" fill="white" text-anchor="middle" font-weight="bold">.83</text>
+</svg>

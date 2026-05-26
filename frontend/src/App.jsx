@@ -222,7 +222,7 @@ function App() {
               <Atom className="w-5 h-5 text-white" />
             </div>
             <div>
-              <h1 className="text-lg font-bold text-white tracking-tight">OncoScreen</h1>
+              <h1 className="text-lg font-bold text-white tracking-tight">GNN Drug Prediction</h1>
               <p className="text-[10px] text-slate-500 font-medium tracking-wider">DRUG DISCOVERY AI</p>
             </div>
           </div>

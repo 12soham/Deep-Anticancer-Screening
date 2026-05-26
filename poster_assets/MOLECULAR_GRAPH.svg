@@ -1,0 +1,26 @@
+<svg width="300" height="180" viewBox="0 0 130 80" xmlns="http://www.w3.org/2000/svg">
+  <!-- Molecular Graph Visualization -->
+  <rect width="130" height="80" fill="#f0f0f0" stroke="#667eea" stroke-width="2"/>
+  
+  <!-- Graph structure -->
+  <!-- Bonds/Edges -->
+  <line x1="35" y1="30" x2="50" y2="25" stroke="#764ba2" stroke-width="2"/>
+  <line x1="50" y1="25" x2="65" y2="30" stroke="#764ba2" stroke-width="2"/>
+  <line x1="50" y1="25" x2="50" y2="45" stroke="#764ba2" stroke-width="2"/>
+  <line x1="65" y1="30" x2="50" y2="45" stroke="#764ba2" stroke-width="2"/>
+  
+  <!-- Atoms/Nodes -->
+  <circle cx="35" cy="30" r="4" fill="#667eea" stroke="#333" stroke-width="1"/>
+  <circle cx="50" cy="25" r="4" fill="#667eea" stroke="#333" stroke-width="1"/>
+  <circle cx="65" cy="30" r="4" fill="#667eea" stroke="#333" stroke-width="1"/>
+  <circle cx="50" cy="45" r="4" fill="#667eea" stroke="#333" stroke-width="1"/>
+  
+  <!-- Atom labels -->
+  <text x="35" y="55" font-size="8" fill="#667eea" text-anchor="middle" font-weight="bold">C</text>
+  <text x="50" y="60" font-size="8" fill="#667eea" text-anchor="middle" font-weight="bold">N</text>
+  <text x="65" y="55" font-size="8" fill="#667eea" text-anchor="middle" font-weight="bold">O</text>
+  <text x="50" y="60" font-size="8" fill="#667eea" text-anchor="middle" font-weight="bold">H</text>
+  
+  <!-- Title -->
+  <text x="65" y="70" font-size="10" fill="#667eea" font-weight="bold">Molecular Graph</text>
+</svg>

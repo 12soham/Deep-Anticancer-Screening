@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Literature Survey - Mermaid Diagram</title>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+            margin: 0;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+            padding: 40px;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #1e5a8e;
+            margin-bottom: 10px;
+            font-size: 28px;
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 40px;
+            font-size: 16px;
+        }
+        
+        .mermaid {
+            display: flex;
+            justify-content: center;
+        }
+        
+        .info-box {
+            background-color: #d4e8f0;
+            border-left: 4px solid #1e5a8e;
+            padding: 20px;
+            margin-top: 40px;
+            border-radius: 4px;
+        }
+        
+        .info-box h3 {
+            color: #0d3b66;
+            margin-top: 0;
+        }
+        
+        .info-box ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .info-box li {
+            padding: 8px 0;
+            color: #333;
+        }
+        
+        .info-box li:before {
+            content: "✓ ";
+            color: #28a745;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        
+        footer {
+            text-align: center;
+            color: #999;
+            font-size: 12px;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Table 1.1: Literature Survey Comparison</h1>
+        <p class="subtitle">Molecular Screening Approaches in Anticancer Drug Discovery</p>
+        
+        <div class="mermaid">
+            graph TD
+                A["<b>Molecular Screening Approaches</b>"] 
+                
+                A --> B["Traditional Experimental<br/>Screening"]
+                A --> C["Classical ML"]
+                A --> D["Deep Learning"]
+                A --> E["<b>Graph Neural Networks</b><br/><b style='color:green'>⭐ PROPOSED ⭐</b>"]
+                
+                B --> B1["✗ Manual feature eng.<br/>✗ Low scalability<br/>✓ High accuracy in vitro<br/>✗ Very high cost"]
+                
+                C --> C1["SVM/Random Forest<br/>✗ Fixed descriptors<br/>✗ Manual handcrafted<br/>• Accuracy: 70-76%<br/>✗ Poor generalization"]
+                
+                D --> D1["ANN/RNN/CNN<br/>✓ Automated features<br/>✗ Vector representation<br/>• Accuracy: 75-82%<br/>✗ Black box"]
+                
+                D --> D2["GCN<br/>✓ Graph-based<br/>✓ Structure learning<br/>• Accuracy: 84-86%<br/>✓ Good interpretability"]
+                
+                E --> E1["<b>✓ Molecular graphs</b><br/><b>✓ Direct structure learning</b><br/><b>✓ Accuracy: ~85%</b><br/><b>✓ Excellent scalability</b><br/><b>✓ Good interpretability</b><br/><b>✓ Accessible web interface</b>"]
+                
+                style A fill:#1e5a8e,color:#fff,font-weight:bold,font-size:16px
+                style E fill:#d4e8f0,color:#0d3b66,font-weight:bold,border:3px solid #1e5a8e
+                style E1 fill:#d4e8f0,color:#0d3b66,font-weight:bold,border:2px solid #28a745
+                style B1 fill:#ffe6e6,color:#333
+                style C1 fill:#fff4e6,color:#333
+                style D1 fill:#fff0f5,color:#333
+                style D2 fill:#e6f3ff,color:#333
+        </div>
+        
+        <div class="info-box">
+            <h3>Key Advantages of the Proposed GNN Approach</h3>
+            <ul>
+                <li>Graph-based representation preserves atomic connectivity and bond relationships</li>
+                <li>Automatic feature learning eliminates manual descriptor engineering bias</li>
+                <li>Scalability efficiently handles large, diverse molecular datasets</li>
+                <li>High accuracy achieves ~85% prediction accuracy with superior generalization</li>
+                <li>Interpretability provides confidence scores and molecular visualizations</li>
+                <li>Accessibility offers web-based interface suitable for experimental researchers</li>
+            </ul>
+        </div>
+        
+        <footer>
+            <p>Figure 1.1: Comparison of Molecular Screening Approaches for Anticancer Drug Discovery</p>
+            <p>Source: OncoScreen AI Project - Literature Survey Analysis</p>
+        </footer>
+    </div>
+    
+    <script>
+        mermaid.initialize({ startOnLoad: true, theme: 'default' });
+        mermaid.contentLoaded();
+    </script>
+</body>
+</html>

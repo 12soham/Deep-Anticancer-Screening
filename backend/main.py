@@ -18,7 +18,7 @@ from src.molecular_graph import MolecularGraphConverter
 from rdkit import Chem
 from rdkit.Chem import Draw, Descriptors
 
-app = FastAPI(title="OncoScreen AI API", description="GNN-based Drug Discovery API")
+app = FastAPI(title="GNN Drug Prediction API", description="GNN-based Drug Discovery API")
 
 # Enable CORS for React frontend
 app.add_middleware(
