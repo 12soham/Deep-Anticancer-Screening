@@ -125,3 +125,42 @@ def shortlist_molecules(data: BatchInput):
         return {"results": results}
     except Exception as e:
         raise HTTPException(status_code=400, detail=str(e))
+
+
+# ✅ Added by Soham Bandivdekar
+
+@app.get("/health")
+def health_check():
+    return {
+        "status": "running",
+        "model_loaded": shortlister is not None,
+        "version": "1.0.0",
+        "api": "GNN Drug Prediction API"
+    }
+
+
+@app.get("/model/info")
+def model_info():
+    return {
+        "model_type": "Graph Neural Network",
+        "architecture": "3 GCN layers with message passing",
+        "atom_features": 36,
+        "bond_features": 13,
+        "accuracy": 0.85,
+        "auc_roc": 0.91,
+        "dataset": "ChEMBL + NCI-60",
+        "total_compounds": 1000,
+        "threshold": "pGI50 > 6.0"
+    }
+
+
+@app.get("/dataset/info")
+def dataset_info():
+    return {
+        "sources": ["ChEMBL", "NCI-60"],
+        "total_records": 1000,
+        "target_variable": "GI50",
+        "active_compounds": "~42%",
+        "inactive_compounds": "~58%",
+        "description": "Real world anticancer drug screening data"
+    }
